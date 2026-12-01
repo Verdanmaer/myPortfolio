@@ -10,6 +10,7 @@ const projects = [
     tech: ["React", "TypeScript", "Vite", "Tailwind CSS"],
     githubUrl: "https://github.com/Verdanmaer/myPortfolio",
     className: "md:-mt-16 md:mb-16",
+    icon: "favicon-av.ico",
   },
   {
     title: "Write It Out",
@@ -18,6 +19,7 @@ const projects = [
     tech: ["Electron", "React", "TypeScript", "Vite"],
     githubUrl: "https://github.com/Verdanmaer/Write-It-Out",
     className: "",
+    icon: "write-it-out.ico",
   },
 ]
 
@@ -204,8 +206,12 @@ function App() {
                 >
                   <article className="flex min-h-[320px] h-full flex-col justify-between rounded-2xl border p-6 transition duration-200 group-hover:-translate-y-1 group-hover:shadow-lg">
                     <div>
-                      <div className="mb-8 flex h-12 w-12 items-center justify-center rounded-xl bg-muted text-sm font-semibold">
-                        {project.title.charAt(0)}
+                      <div className="mb-8 flex h-12 w-12 items-center justify-center text-sm font-semibold">
+                        <img
+                          src={project.icon}
+                          alt="Favicon"
+                          className="h-full w-full object-cover rounded-lg"
+                        />
                       </div>
 
                       <h3 className="text-xl font-semibold">{project.title}</h3>
